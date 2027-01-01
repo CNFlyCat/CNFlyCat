@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="414.34062860154955" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="414.34062860154955" y="0" width="25.3409528089528" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="439.68158141050236" y="0" width="11.065024061256613" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="450.746605471759" y="0" width="9.25339452824104" height="8" fill="#6E4C13"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="414.2976853030343" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="414.2976853030343" y="0" width="25.338326409256478" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="439.63601171229084" y="0" width="11.111552804408642" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="450.74756451669947" y="0" width="9.252435483300538" height="8" fill="#6E4C13"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                             </div>
                             <small>
                                 <div>520 MB</div>
-                                <div>90.07%</div>
+                                <div>90.06%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -49,7 +49,7 @@
                             </div>
                             <small>
                                 <div>13.9 MB</div>
-                                <div>2.41%</div>
+                                <div>2.42%</div>
                             </small>
                         </div>
                     </section>
